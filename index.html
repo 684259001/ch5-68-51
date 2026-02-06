@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Attractions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Must-Visit Attractions</h1>
+            <p class="subtitle">Discover the wonders of the world</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Loading amazing places...</p>
+        </div>
+
+        <div id="attractions-grid" class="attractions-grid" style="display: none;">
+            <!-- Cards will be injected here by JS -->
+        </div>
+
+        <div id="error-message" class="error-message" style="display: none;">
+            <p>Oops! Something went wrong while loading the data.</p>
+            <button onclick="fetchAttractions()">Try Again</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 World Travel Guide. Data provided by Melivecode.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
